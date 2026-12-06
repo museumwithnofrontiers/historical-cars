@@ -10,6 +10,9 @@
 // legacy partner page (/partner/… and /partner-objects/…).
 // tags: a legacy facet value in an old search address (?material=…), the
 // tag's legacy id.
+// countries: a legacy country code in an old address (?country=uk) that is
+// not the country's ISO code, and the country id it stands for (pass 8, W1r;
+// read by viewer-core 2.37.0 and later).
 export const legacyPaths = Object.freeze({
   items: Object.freeze({
     "mwnf3/objects/bar/hr/mus11_a/34": "3198ae9c-013b-5b14-b430-71d27c928c5a",
@@ -265,5 +268,14 @@ export const legacyPaths = Object.freeze({
     "type_2137": "45e095ee-6780-5237-9d4a-192febf0610d",
     "type_2138": "44d5ed98-1670-54dc-8273-1bd2e67b0129",
     "type_221b": "f9f0530f-b421-54f2-9f40-6261dede4986",
+  }),
+  countries: Object.freeze({
+    "pa": "pse",
+    "qt": "qat",
+    "rm": "rou",
+    "sb": "srb",
+    "sw": "che",
+    "ua": "are",
+    "uk": "gbr",
   }),
 })
